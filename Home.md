@@ -12,8 +12,8 @@ Imagine you have simple Sitecore site with a couple of .cshtml files and a few c
 
 **Remark**, this case is not from real life, but helps to understand without spreading on details.
 
-With Sitecore Bootcamp, this is very simple:
-**1.** Create an empty Visual Studio solution with single empty web project where mentioned .cshtml and .config files are added to. Delete the web.config file.
+With Sitecore Bootcamp, this is very simple:  
+**1.** Create an empty Visual Studio solution with single empty web project where mentioned .cshtml and .config files are added to. Delete the web.config file.  
 **2.** Open NuGet Console and type:
 ```ps
 Install-Package Sitecore.Bootcamp
