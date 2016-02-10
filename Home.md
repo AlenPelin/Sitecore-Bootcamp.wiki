@@ -10,9 +10,33 @@ There is no universal, simple, easy-to-upgrade and easy-to-use (at the same time
 
 ### How
 
+#### - Development run Ctrl+F5
+
+Imagine you have simple Sitecore site with a couple of .cshtml files and a few config files. Lets assume that you want to run this solution to see how it looks like.
+
+**Prerequisites:**
+* SQL Express is installed and current Windows user is an administrator
+* QA version of SIM is installed, necessary version of Sitecore is available in SIM QA (it is presented in combobox in Install Instance dialog) and NuGet packages are generated (Ribbon -> Home -> Bundled Tools -> Generate NuGet)
+
+With Sitecore Bootcamp, this is very simple:  
+**1.** Create an empty Visual Studio solution with single empty web project where mentioned .cshtml and .config files are added to. Delete the web.config file.  
+**2.** Open NuGet Console and type:
+```ps
+Install-Package Sitecore.Bootcamp
+Install-Package SC.Sitecore.Kernel -Version 8.1.0.151207
+```
+**3.** Press Ctrl+F5
+**4.** Open `http://localhost:12345/sitecore`, log in to Content Editor and create necessary items for .cshtml files  
+**5.** Perform publish and enjoy working website
+
+**Note**, in the solution there are **no Sitecore out-of-the-box files** excepting the `Sitecore.Kernel` assembly that is used to define necessary Sitecore version, all the rest files are copied from `C:\ProgramData\Sitecore\NuGet` folder or downloaded from `http://dl.sitecore.net`.
+
+#### - Publish to Azure Web Apps
+
 Imagine you have simple Sitecore site with a couple of .cshtml files and a few config files. Lets assume that you want to deploy this solution to Azure Web Apps, for example. 
 
-**Remark**, this case is not from real life, but helps to understand without spreading on details.
+**Prerequisites:**
+* QA version of SIM is installed, necessary version of Sitecore is available in SIM QA (it is presented in combobox in Install Instance dialog) and NuGet packages are generated (Ribbon -> Home -> Bundled Tools -> Generate NuGet)
 
 With Sitecore Bootcamp, this is very simple:  
 **1.** Create an empty Visual Studio solution with single empty web project where mentioned .cshtml and .config files are added to. Delete the web.config file.  
