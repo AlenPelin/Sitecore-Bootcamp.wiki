@@ -25,7 +25,7 @@ With Sitecore Bootcamp, this is very simple:
 Install-Package Sitecore.Bootcamp
 Install-Package SC.Sitecore.Kernel -Version 8.1.0.151207
 ```
-**3.** Press Ctrl+F5
+**3.** Press Ctrl+F5  
 **4.** Open `http://localhost:12345/sitecore`, log in to Content Editor and create necessary items for .cshtml files  
 **5.** Perform publish and enjoy working website
 
