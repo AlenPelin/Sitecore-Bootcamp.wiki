@@ -4,6 +4,8 @@ Sitecore Bootcamp is a project which is designed to simplify deployment of Sitec
 
 Check [this article](http://www.alen.me.uk/2016/01/sitecore-instance-manager-sitecore.html) with a lot of screenshots.
 
+Check [3-minute video](http://screencast.com/t/JJzz3hF6) where the Bootcamp is shown.
+
 ### Why
 
 There is no universal, simple, easy-to-upgrade and easy-to-use (at the same time) approach of deploying Sitecore application. Sitecore Bootcamp tries to create this way, so please welcome brief description how it does.
